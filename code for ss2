@@ -1,0 +1,6 @@
+<div style="width: 360px; height: 640px; position: relative; background-image: url(https://via.placeholder.com/360x640)">
+  <div style="width: 90px; height: 33px; left: 35px; top: 93px; position: absolute; background: #FB6E6E; border: 1px black solid"></div>
+  <div style="width: 138px; height: 43px; left: 27px; top: 99px; position: absolute; color: black; font-size: 18px; font-family: Itim; font-weight: 400; word-wrap: break-word">     EVENTS</div>
+  <div style="width: 188px; height: 236px; left: 71px; top: 186px; position: absolute; background: #D681DD"></div>
+  <div style="width: 184px; height: 229px; left: 98px; top: 192px; position: absolute; color: black; font-size: 14px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word"> SOLO SINGING<br/>   <br/>DANCING <br/><br/>FASHION WALK <br/><br/>HERO & HEROINE DAY<br/><br/>RETRO DAY <br/><br/>SPORTS EVENTS<br/><br/>TRACK EVENTS</div>
+</div>
